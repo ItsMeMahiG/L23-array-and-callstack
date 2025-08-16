@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>js pop & join</h2>
+        <p id="myjoin"></p>
+        <p id="p1"></p>
+        <p id="p2"></p>
+<script>
+    var animal=["dog","cat","rabbit","yak"];
+    document.getElementById("myjoin").innerHTML=animal.join("*");
+    document.getElementById("p1").innerHTML = animal;
+    animal.pop();
+    document.getElementById("p2").innerHTML = animal;
+
+</script>
+    </body>
+</html>
